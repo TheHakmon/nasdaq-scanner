@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:35:47",
+  "generated_at": "2026-12-02T16:25:30",
   "signals": [
     {
       "date": "2026-11-03",
@@ -13,7 +13,10 @@
       "is_recent_breakout": true,
       "kind": "breakout",
       "ret_1d": 4.71,
-      "ret_5d": 4.94
+      "ret_5d": 4.94,
+      "ret_20d": 7.21,
+      "max_drawdown_20d": -0.98,
+      "max_gain_20d": 5.1
     },
     {
       "date": "2026-11-03",
@@ -27,7 +30,10 @@
       "is_recent_breakout": true,
       "kind": "breakout",
       "ret_1d": -0.48,
-      "ret_5d": -0.81
+      "ret_5d": -0.81,
+      "ret_20d": 0.78,
+      "max_drawdown_20d": -3.03,
+      "max_gain_20d": 0.36
     },
     {
       "date": "2026-11-03",
@@ -41,7 +47,10 @@
       "is_recent_breakout": true,
       "kind": "breakout",
       "ret_1d": -3.34,
-      "ret_5d": -4.7
+      "ret_5d": -4.7,
+      "ret_20d": 5.81,
+      "max_drawdown_20d": -13.75,
+      "max_gain_20d": 6.51
     },
     {
       "date": "2026-11-03",
@@ -55,7 +64,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 5.9,
-      "ret_5d": 8.2
+      "ret_5d": 8.2,
+      "ret_20d": 0.92,
+      "max_drawdown_20d": -1.81,
+      "max_gain_20d": 10.1
     },
     {
       "date": "2026-11-03",
@@ -69,7 +81,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 2.62,
-      "ret_5d": 0.71
+      "ret_5d": 0.71,
+      "ret_20d": 4.3,
+      "max_drawdown_20d": -3.19,
+      "max_gain_20d": 3.31
     },
     {
       "date": "2026-11-03",
@@ -83,7 +98,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 3.73,
-      "ret_5d": 0.86
+      "ret_5d": 0.86,
+      "ret_20d": 5.74,
+      "max_drawdown_20d": -5.01,
+      "max_gain_20d": 3.73
     },
     {
       "date": "2026-11-03",
@@ -97,7 +115,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 1.56,
-      "ret_5d": 0.27
+      "ret_5d": 0.27,
+      "ret_20d": -1.53,
+      "max_drawdown_20d": -2.35,
+      "max_gain_20d": 1.56
     },
     {
       "date": "2026-11-03",
@@ -111,7 +132,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 3.47,
-      "ret_5d": 2.18
+      "ret_5d": 2.18,
+      "ret_20d": 3.24,
+      "max_drawdown_20d": 0.0,
+      "max_gain_20d": 4.13
     },
     {
       "date": "2026-11-03",
@@ -125,7 +149,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 0.62,
-      "ret_5d": -19.72
+      "ret_5d": -19.72,
+      "ret_20d": -16.25,
+      "max_drawdown_20d": -29.65,
+      "max_gain_20d": 0.62
     },
     {
       "date": "2026-11-03",
@@ -139,7 +166,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 2.21,
-      "ret_5d": 1.73
+      "ret_5d": 1.73,
+      "ret_20d": 4.24,
+      "max_drawdown_20d": 0.0,
+      "max_gain_20d": 3.62
     },
     {
       "date": "2026-11-03",
@@ -153,7 +183,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 7.1,
-      "ret_5d": -3.74
+      "ret_5d": -3.74,
+      "ret_20d": -8.45,
+      "max_drawdown_20d": -14.85,
+      "max_gain_20d": 7.1
     },
     {
       "date": "2026-11-03",
@@ -167,7 +200,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 2.22,
-      "ret_5d": 1.74
+      "ret_5d": 1.74,
+      "ret_20d": 3.46,
+      "max_drawdown_20d": -2.01,
+      "max_gain_20d": 8.11
     },
     {
       "date": "2026-11-03",
@@ -181,7 +217,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 3.44,
-      "ret_5d": 3.23
+      "ret_5d": 3.23,
+      "ret_20d": 0.5,
+      "max_drawdown_20d": -2.97,
+      "max_gain_20d": 6.29
     },
     {
       "date": "2026-11-03",
@@ -208,7 +247,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 3.33,
-      "ret_5d": 3.01
+      "ret_5d": 3.01,
+      "ret_20d": 2.95,
+      "max_drawdown_20d": 0.0,
+      "max_gain_20d": 4.76
     },
     {
       "date": "2026-11-03",
@@ -222,7 +264,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": -3.23,
-      "ret_5d": -6.31
+      "ret_5d": -6.31,
+      "ret_20d": -14.46,
+      "max_drawdown_20d": -25.45,
+      "max_gain_20d": 0.0
     },
     {
       "date": "2026-11-03",
@@ -236,7 +281,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 3.33,
-      "ret_5d": -3.9
+      "ret_5d": -3.9,
+      "ret_20d": -7.95,
+      "max_drawdown_20d": -10.62,
+      "max_gain_20d": 3.33
     },
     {
       "date": "2026-11-03",
@@ -250,7 +298,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 4.19,
-      "ret_5d": 2.03
+      "ret_5d": 2.03,
+      "ret_20d": 5.16,
+      "max_drawdown_20d": -0.62,
+      "max_gain_20d": 6.46
     },
     {
       "date": "2026-11-03",
@@ -264,7 +315,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 9.64,
-      "ret_5d": 5.04
+      "ret_5d": 5.04,
+      "ret_20d": 7.62,
+      "max_drawdown_20d": -2.19,
+      "max_gain_20d": 15.35
     },
     {
       "date": "2026-11-03",
@@ -278,7 +332,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 2.54,
-      "ret_5d": 3.19
+      "ret_5d": 3.19,
+      "ret_20d": 6.77,
+      "max_drawdown_20d": 0.0,
+      "max_gain_20d": 7.91
     },
     {
       "date": "2026-11-03",
@@ -292,7 +349,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 5.31,
-      "ret_5d": 5.0
+      "ret_5d": 5.0,
+      "ret_20d": 6.02,
+      "max_drawdown_20d": 0.0,
+      "max_gain_20d": 8.11
     },
     {
       "date": "2026-11-03",
@@ -306,7 +366,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": -4.92,
-      "ret_5d": -7.41
+      "ret_5d": -7.41,
+      "ret_20d": -0.84,
+      "max_drawdown_20d": -9.36,
+      "max_gain_20d": 0.0
     },
     {
       "date": "2026-11-03",
@@ -320,7 +383,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 9.38,
-      "ret_5d": 2.11
+      "ret_5d": 2.11,
+      "ret_20d": -5.05,
+      "max_drawdown_20d": -9.46,
+      "max_gain_20d": 9.38
     },
     {
       "date": "2026-11-03",
@@ -334,7 +400,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 2.67,
-      "ret_5d": 4.6
+      "ret_5d": 4.6,
+      "ret_20d": 9.74,
+      "max_drawdown_20d": 0.0,
+      "max_gain_20d": 10.73
     },
     {
       "date": "2026-11-03",
@@ -348,7 +417,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 7.34,
-      "ret_5d": 2.83
+      "ret_5d": 2.83,
+      "ret_20d": -1.0,
+      "max_drawdown_20d": -13.22,
+      "max_gain_20d": 7.34
     },
     {
       "date": "2026-11-03",
@@ -362,7 +434,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 5.64,
-      "ret_5d": 11.94
+      "ret_5d": 11.94,
+      "ret_20d": 10.3,
+      "max_drawdown_20d": 0.0,
+      "max_gain_20d": 13.97
     },
     {
       "date": "2026-11-03",
@@ -376,7 +451,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 2.04,
-      "ret_5d": 2.85
+      "ret_5d": 2.85,
+      "ret_20d": 2.34,
+      "max_drawdown_20d": -2.17,
+      "max_gain_20d": 3.07
     },
     {
       "date": "2026-11-03",
@@ -390,7 +468,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 8.33,
-      "ret_5d": -2.77
+      "ret_5d": -2.77,
+      "ret_20d": -4.45,
+      "max_drawdown_20d": -16.76,
+      "max_gain_20d": 8.33
     },
     {
       "date": "2026-11-03",
@@ -404,7 +485,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": -3.67,
-      "ret_5d": -11.23
+      "ret_5d": -11.23,
+      "ret_20d": -4.25,
+      "max_drawdown_20d": -18.13,
+      "max_gain_20d": 0.0
     },
     {
       "date": "2026-11-03",
@@ -418,7 +502,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 4.07,
-      "ret_5d": 4.65
+      "ret_5d": 4.65,
+      "ret_20d": 3.01,
+      "max_drawdown_20d": -3.02,
+      "max_gain_20d": 4.76
     },
     {
       "date": "2026-11-03",
@@ -432,7 +519,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 2.96,
-      "ret_5d": 1.59
+      "ret_5d": 1.59,
+      "ret_20d": 8.25,
+      "max_drawdown_20d": -0.2,
+      "max_gain_20d": 9.82
     },
     {
       "date": "2026-11-03",
@@ -446,7 +536,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 3.42,
-      "ret_5d": 0.98
+      "ret_5d": 0.98,
+      "ret_20d": 3.59,
+      "max_drawdown_20d": -8.45,
+      "max_gain_20d": 3.42
     },
     {
       "date": "2026-11-03",
@@ -460,7 +553,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": -0.32,
-      "ret_5d": -3.83
+      "ret_5d": -3.83,
+      "ret_20d": -8.32,
+      "max_drawdown_20d": -17.3,
+      "max_gain_20d": 0.0
     },
     {
       "date": "2026-11-03",
@@ -474,7 +570,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 2.61,
-      "ret_5d": -0.67
+      "ret_5d": -0.67,
+      "ret_20d": 3.97,
+      "max_drawdown_20d": -0.67,
+      "max_gain_20d": 7.45
     },
     {
       "date": "2026-11-03",
@@ -488,7 +587,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 3.94,
-      "ret_5d": 3.66
+      "ret_5d": 3.66,
+      "ret_20d": 6.99,
+      "max_drawdown_20d": -0.2,
+      "max_gain_20d": 7.02
     },
     {
       "date": "2026-11-03",
@@ -502,7 +604,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 5.49,
-      "ret_5d": 2.95
+      "ret_5d": 2.95,
+      "ret_20d": 4.85,
+      "max_drawdown_20d": -6.29,
+      "max_gain_20d": 5.49
     },
     {
       "date": "2026-11-03",
@@ -516,7 +621,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 1.64,
-      "ret_5d": 1.38
+      "ret_5d": 1.38,
+      "ret_20d": 9.11,
+      "max_drawdown_20d": -8.48,
+      "max_gain_20d": 12.38
     },
     {
       "date": "2026-11-03",
@@ -530,7 +638,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 4.59,
-      "ret_5d": 1.02
+      "ret_5d": 1.02,
+      "ret_20d": 5.15,
+      "max_drawdown_20d": -3.84,
+      "max_gain_20d": 4.59
     },
     {
       "date": "2026-11-03",
@@ -544,7 +655,10 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 3.8,
-      "ret_5d": 0.4
+      "ret_5d": 0.4,
+      "ret_20d": 2.27,
+      "max_drawdown_20d": -6.24,
+      "max_gain_20d": 3.8
     },
     {
       "date": "2026-11-04",
@@ -4817,7 +4931,8 @@
       "rs_vs_spy": 1.23,
       "is_recent_breakout": true,
       "kind": "breakout",
-      "ret_1d": 14.13
+      "ret_1d": 14.13,
+      "ret_5d": 14.62
     },
     {
       "date": "2026-11-21",
@@ -4830,7 +4945,8 @@
       "rs_vs_spy": 1.16,
       "is_recent_breakout": true,
       "kind": "breakout",
-      "ret_1d": -1.32
+      "ret_1d": -1.32,
+      "ret_5d": 14.21
     },
     {
       "date": "2026-11-21",
@@ -4843,7 +4959,8 @@
       "rs_vs_spy": 1.1,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 1.15
+      "ret_1d": 1.15,
+      "ret_5d": 0.39
     },
     {
       "date": "2026-11-21",
@@ -4856,7 +4973,8 @@
       "rs_vs_spy": 1.29,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -1.96
+      "ret_1d": -1.96,
+      "ret_5d": 6.05
     },
     {
       "date": "2026-11-21",
@@ -4869,7 +4987,8 @@
       "rs_vs_spy": 1.19,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 2.49
+      "ret_1d": 2.49,
+      "ret_5d": 0.32
     },
     {
       "date": "2026-11-21",
@@ -4882,7 +5001,8 @@
       "rs_vs_spy": 1.64,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -3.96
+      "ret_1d": -3.96,
+      "ret_5d": 0.0
     },
     {
       "date": "2026-11-21",
@@ -4895,7 +5015,8 @@
       "rs_vs_spy": 1.1,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -0.12
+      "ret_1d": -0.12,
+      "ret_5d": 12.49
     },
     {
       "date": "2026-11-21",
@@ -4908,7 +5029,8 @@
       "rs_vs_spy": 1.22,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -2.0
+      "ret_1d": -2.0,
+      "ret_5d": 6.04
     },
     {
       "date": "2026-11-21",
@@ -4921,7 +5043,8 @@
       "rs_vs_spy": 1.23,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 4.83
+      "ret_1d": 4.83,
+      "ret_5d": -0.44
     },
     {
       "date": "2026-11-21",
@@ -4934,7 +5057,8 @@
       "rs_vs_spy": 1.07,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 0.02
+      "ret_1d": 0.02,
+      "ret_5d": 2.92
     },
     {
       "date": "2026-11-21",
@@ -4947,7 +5071,8 @@
       "rs_vs_spy": 1.08,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 0.39
+      "ret_1d": 0.39,
+      "ret_5d": 0.76
     },
     {
       "date": "2026-11-21",
@@ -4960,7 +5085,8 @@
       "rs_vs_spy": 1.05,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 1.87
+      "ret_1d": 1.87,
+      "ret_5d": -1.16
     },
     {
       "date": "2026-11-21",
@@ -4973,7 +5099,8 @@
       "rs_vs_spy": 1.1,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 2.34
+      "ret_1d": 2.34,
+      "ret_5d": 14.49
     },
     {
       "date": "2026-11-21",
@@ -4986,7 +5113,8 @@
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 1.04
+      "ret_1d": 1.04,
+      "ret_5d": -2.91
     },
     {
       "date": "2026-11-21",
@@ -4999,7 +5127,8 @@
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 2.39
+      "ret_1d": 2.39,
+      "ret_5d": 6.73
     },
     {
       "date": "2026-11-21",
@@ -5012,7 +5141,8 @@
       "rs_vs_spy": 1.36,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 0.9
+      "ret_1d": 0.9,
+      "ret_5d": 11.48
     },
     {
       "date": "2026-11-21",
@@ -5025,7 +5155,8 @@
       "rs_vs_spy": 1.14,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 2.03
+      "ret_1d": 2.03,
+      "ret_5d": 0.85
     },
     {
       "date": "2026-11-21",
@@ -5038,7 +5169,8 @@
       "rs_vs_spy": 1.02,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 0.09
+      "ret_1d": 0.09,
+      "ret_5d": 1.79
     },
     {
       "date": "2026-11-21",
@@ -5051,7 +5183,8 @@
       "rs_vs_spy": 1.04,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 3.27
+      "ret_1d": 3.27,
+      "ret_5d": 4.03
     },
     {
       "date": "2026-11-24",
@@ -5064,7 +5197,8 @@
       "rs_vs_spy": 1.24,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -1.58
+      "ret_1d": -1.58,
+      "ret_5d": -6.71
     },
     {
       "date": "2026-11-24",
@@ -5077,7 +5211,8 @@
       "rs_vs_spy": 1.49,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -0.33
+      "ret_1d": -0.33,
+      "ret_5d": 8.69
     },
     {
       "date": "2026-11-25",
@@ -5958,7 +6093,8 @@
       "vol_ratio": 1.27,
       "rs_vs_spy": 1.03,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 3.61
     },
     {
       "date": "2026-11-28",
@@ -5970,7 +6106,8 @@
       "vol_ratio": 1.51,
       "rs_vs_spy": 1.03,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.39
     },
     {
       "date": "2026-12-01",
@@ -5982,7 +6119,8 @@
       "vol_ratio": 1.84,
       "rs_vs_spy": 1.14,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": -1.01
     },
     {
       "date": "2026-12-01",
@@ -5994,7 +6132,8 @@
       "vol_ratio": 1.82,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": -2.93
     },
     {
       "date": "2026-12-01",
@@ -6006,7 +6145,8 @@
       "vol_ratio": 2.19,
       "rs_vs_spy": 1.08,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": -0.65
     },
     {
       "date": "2026-12-01",
@@ -6018,7 +6158,8 @@
       "vol_ratio": 1.06,
       "rs_vs_spy": 1.54,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": -2.07
     },
     {
       "date": "2026-12-01",
@@ -6030,7 +6171,8 @@
       "vol_ratio": 1.28,
       "rs_vs_spy": 1.24,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": -0.66
     },
     {
       "date": "2026-12-01",
@@ -6042,7 +6184,8 @@
       "vol_ratio": 1.46,
       "rs_vs_spy": 1.21,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": 0.48
     },
     {
       "date": "2026-12-01",
@@ -6054,7 +6197,8 @@
       "vol_ratio": 1.27,
       "rs_vs_spy": 0.95,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": 0.19
     },
     {
       "date": "2026-12-01",
@@ -6078,7 +6222,8 @@
       "vol_ratio": 1.5,
       "rs_vs_spy": 1.25,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.77
     },
     {
       "date": "2026-12-01",
@@ -6090,7 +6235,8 @@
       "vol_ratio": 1.89,
       "rs_vs_spy": 1.14,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 3.92
     },
     {
       "date": "2026-12-01",
@@ -6102,7 +6248,8 @@
       "vol_ratio": 1.53,
       "rs_vs_spy": 1.2,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.19
     },
     {
       "date": "2026-12-01",
@@ -6114,7 +6261,8 @@
       "vol_ratio": 2.08,
       "rs_vs_spy": 1.27,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.0
     },
     {
       "date": "2026-12-01",
@@ -6126,7 +6274,8 @@
       "vol_ratio": 2.24,
       "rs_vs_spy": 1.2,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 3.6
     },
     {
       "date": "2026-12-01",
@@ -6138,7 +6287,8 @@
       "vol_ratio": 1.51,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.12
     },
     {
       "date": "2026-12-01",
@@ -6150,7 +6300,8 @@
       "vol_ratio": 2.42,
       "rs_vs_spy": 1.85,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 7.37
     },
     {
       "date": "2026-12-01",
@@ -6162,7 +6313,8 @@
       "vol_ratio": 2.2,
       "rs_vs_spy": 1.02,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.59
     },
     {
       "date": "2026-12-01",
@@ -6174,7 +6326,8 @@
       "vol_ratio": 1.65,
       "rs_vs_spy": 1.48,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -2.38
     },
     {
       "date": "2026-12-01",
@@ -6186,7 +6339,8 @@
       "vol_ratio": 1.13,
       "rs_vs_spy": 1.13,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.08
     },
     {
       "date": "2026-12-01",
@@ -6198,7 +6352,8 @@
       "vol_ratio": 1.5,
       "rs_vs_spy": 1.05,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.18
     },
     {
       "date": "2026-12-01",
@@ -6210,7 +6365,8 @@
       "vol_ratio": 1.92,
       "rs_vs_spy": 1.09,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.54
     },
     {
       "date": "2026-12-01",
@@ -6222,7 +6378,8 @@
       "vol_ratio": 2.0,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.16
     },
     {
       "date": "2026-12-01",
@@ -6234,7 +6391,8 @@
       "vol_ratio": 1.3,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.93
     },
     {
       "date": "2026-12-01",
@@ -6246,7 +6404,8 @@
       "vol_ratio": 1.8,
       "rs_vs_spy": 1.23,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.01
     },
     {
       "date": "2026-12-01",
@@ -6258,7 +6417,8 @@
       "vol_ratio": 2.09,
       "rs_vs_spy": 1.34,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.29
     },
     {
       "date": "2026-12-01",
@@ -6270,7 +6430,8 @@
       "vol_ratio": 1.3,
       "rs_vs_spy": 1.25,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 3.08
     },
     {
       "date": "2026-12-01",
@@ -6282,7 +6443,8 @@
       "vol_ratio": 1.18,
       "rs_vs_spy": 1.28,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.92
     },
     {
       "date": "2026-12-01",
@@ -6294,7 +6456,8 @@
       "vol_ratio": 1.2,
       "rs_vs_spy": 1.07,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.0
     },
     {
       "date": "2026-12-01",
@@ -6306,7 +6469,8 @@
       "vol_ratio": 1.59,
       "rs_vs_spy": 1.01,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.3
     },
     {
       "date": "2026-12-01",
@@ -6318,7 +6482,8 @@
       "vol_ratio": 1.84,
       "rs_vs_spy": 1.12,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.98
     },
     {
       "date": "2026-12-01",
@@ -6330,7 +6495,8 @@
       "vol_ratio": 1.16,
       "rs_vs_spy": 1.19,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.94
     },
     {
       "date": "2026-12-01",
@@ -6342,7 +6508,8 @@
       "vol_ratio": 1.16,
       "rs_vs_spy": 1.05,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.37
     },
     {
       "date": "2026-12-01",
@@ -6354,7 +6521,8 @@
       "vol_ratio": 1.43,
       "rs_vs_spy": 1.12,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.17
     },
     {
       "date": "2026-12-01",
@@ -6366,7 +6534,8 @@
       "vol_ratio": 1.48,
       "rs_vs_spy": 1.03,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.84
     },
     {
       "date": "2026-12-01",
@@ -6378,7 +6547,8 @@
       "vol_ratio": 2.08,
       "rs_vs_spy": 1.12,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.92
     },
     {
       "date": "2026-12-01",
@@ -6390,7 +6560,8 @@
       "vol_ratio": 1.57,
       "rs_vs_spy": 1.11,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.61
     },
     {
       "date": "2026-12-01",
@@ -6402,7 +6573,8 @@
       "vol_ratio": 1.51,
       "rs_vs_spy": 1.02,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.13
     },
     {
       "date": "2026-12-01",
@@ -6414,7 +6586,8 @@
       "vol_ratio": 1.1,
       "rs_vs_spy": 1.26,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -2.91
     },
     {
       "date": "2026-12-01",
@@ -6426,7 +6599,8 @@
       "vol_ratio": 2.1,
       "rs_vs_spy": 1.31,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.45
     },
     {
       "date": "2026-12-01",
@@ -6438,7 +6612,8 @@
       "vol_ratio": 3.42,
       "rs_vs_spy": 1.02,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 3.18
     },
     {
       "date": "2026-12-01",
@@ -6450,7 +6625,8 @@
       "vol_ratio": 1.33,
       "rs_vs_spy": 1.24,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.05
     },
     {
       "date": "2026-12-01",
@@ -6462,7 +6638,8 @@
       "vol_ratio": 1.56,
       "rs_vs_spy": 1.03,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.71
     },
     {
       "date": "2026-12-01",
@@ -6474,7 +6651,8 @@
       "vol_ratio": 8.19,
       "rs_vs_spy": 1.56,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 11.61
     },
     {
       "date": "2026-12-01",
@@ -6486,7 +6664,8 @@
       "vol_ratio": 3.36,
       "rs_vs_spy": 1.26,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.24
     },
     {
       "date": "2026-12-01",
@@ -6498,7 +6677,8 @@
       "vol_ratio": 1.43,
       "rs_vs_spy": 1.12,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.21
     },
     {
       "date": "2026-12-01",
@@ -6510,7 +6690,8 @@
       "vol_ratio": 1.56,
       "rs_vs_spy": 1.01,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.3
     },
     {
       "date": "2026-12-01",
@@ -6522,7 +6703,8 @@
       "vol_ratio": 1.72,
       "rs_vs_spy": 1.13,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -2.36
     },
     {
       "date": "2026-12-01",
@@ -6534,7 +6716,8 @@
       "vol_ratio": 1.44,
       "rs_vs_spy": 1.36,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.71
     },
     {
       "date": "2026-12-01",
@@ -6546,7 +6729,8 @@
       "vol_ratio": 1.04,
       "rs_vs_spy": 1.02,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.25
     },
     {
       "date": "2026-12-01",
@@ -6558,7 +6742,8 @@
       "vol_ratio": 1.01,
       "rs_vs_spy": 1.07,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.29
     },
     {
       "date": "2026-12-01",
@@ -6570,7 +6755,8 @@
       "vol_ratio": 1.22,
       "rs_vs_spy": 0.98,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.21
     },
     {
       "date": "2026-12-01",
@@ -6582,7 +6768,8 @@
       "vol_ratio": 1.19,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.11
     },
     {
       "date": "2026-12-01",
@@ -6594,7 +6781,8 @@
       "vol_ratio": 1.43,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.12
     },
     {
       "date": "2026-12-01",
@@ -6606,7 +6794,8 @@
       "vol_ratio": 1.88,
       "rs_vs_spy": 1.11,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.93
     },
     {
       "date": "2026-12-01",
@@ -6618,7 +6807,8 @@
       "vol_ratio": 1.97,
       "rs_vs_spy": 1.1,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.35
     },
     {
       "date": "2026-12-01",
@@ -6630,31 +6820,228 @@
       "vol_ratio": 1.16,
       "rs_vs_spy": 1.21,
       "is_recent_breakout": false,
+      "kind": "watchlist",
+      "ret_1d": -0.64
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "GTLB",
+      "score": 99,
+      "price_at_entry": 52.56,
+      "pct_above_ma150": 32.18,
+      "rsi": 64.3,
+      "vol_ratio": 3.29,
+      "rs_vs_spy": 1.2,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "SMMT",
+      "score": 63,
+      "price_at_entry": 26.16,
+      "pct_above_ma150": 70.18,
+      "rsi": 77.1,
+      "vol_ratio": 1.29,
+      "rs_vs_spy": 1.9,
+      "is_recent_breakout": false,
       "kind": "watchlist"
     }
   ],
   "summary": {
-    "total_signals": 489,
+    "total_signals": 491,
     "by_horizon": {
       "1d": {
-        "n": 426,
-        "win_rate": 51.4,
-        "avg_return": 0.22,
-        "median_return": 0.06,
+        "n": 482,
+        "win_rate": 53.7,
+        "avg_return": 0.3,
+        "median_return": 0.18,
         "best": 14.13,
         "worst": -16.15,
-        "stdev": 3.35
+        "stdev": 3.25
       },
       "5d": {
-        "n": 337,
-        "win_rate": 52.5,
-        "avg_return": -0.54,
-        "median_return": 0.27,
+        "n": 358,
+        "win_rate": 53.9,
+        "avg_return": -0.25,
+        "median_return": 0.39,
         "best": 20.65,
         "worst": -40.16,
-        "stdev": 6.29
+        "stdev": 6.39
+      },
+      "20d": {
+        "n": 38,
+        "win_rate": 71.1,
+        "avg_return": 1.62,
+        "median_return": 3.35,
+        "best": 10.3,
+        "worst": -16.25,
+        "stdev": 6.36
       }
     },
-    "by_score_band": {}
+    "by_score_band": {
+      "60-69": {
+        "n": 7,
+        "win_rate": 85.7,
+        "good_rate": 42.9,
+        "avg_return_20d": 3.43
+      },
+      "70-79": {
+        "n": 12,
+        "win_rate": 58.3,
+        "good_rate": 33.3,
+        "avg_return_20d": 2.31
+      },
+      "80+": {
+        "n": 19,
+        "win_rate": 73.7,
+        "good_rate": 31.6,
+        "avg_return_20d": 0.53
+      }
+    },
+    "top_winners": [
+      {
+        "date": "2026-11-03",
+        "ticker": "ABNB",
+        "score": 73,
+        "price_at_entry": 171.11,
+        "ret_20d": 10.3
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "COST",
+        "score": 74,
+        "price_at_entry": 1040.55,
+        "ret_20d": 9.74
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "S",
+        "score": 63,
+        "price_at_entry": 23.16,
+        "ret_20d": 9.11
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "WTW",
+        "score": 71,
+        "price_at_entry": 325.51,
+        "ret_20d": 8.25
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "DLTR",
+        "score": 82,
+        "price_at_entry": 138.6,
+        "ret_20d": 7.62
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "SBUX",
+        "score": 107,
+        "price_at_entry": 104.4,
+        "ret_20d": 7.21
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "IDXX",
+        "score": 65,
+        "price_at_entry": 671.64,
+        "ret_20d": 6.99
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "ADP",
+        "score": 80,
+        "price_at_entry": 298.78,
+        "ret_20d": 6.77
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "AAPL",
+        "score": 78,
+        "price_at_entry": 338.32,
+        "ret_20d": 6.02
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "TSLA",
+        "score": 80,
+        "price_at_entry": 403.82,
+        "ret_20d": 5.81
+      }
+    ],
+    "top_losers": [
+      {
+        "date": "2026-11-03",
+        "ticker": "NTRA",
+        "score": 97,
+        "price_at_entry": 378.92,
+        "ret_20d": -16.25
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "ADI",
+        "score": 85,
+        "price_at_entry": 412.85,
+        "ret_20d": -14.46
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "ETSY",
+        "score": 95,
+        "price_at_entry": 92.45,
+        "ret_20d": -8.45
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "TXN",
+        "score": 68,
+        "price_at_entry": 302.02,
+        "ret_20d": -8.32
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "MNST",
+        "score": 84,
+        "price_at_entry": 48.02,
+        "ret_20d": -7.95
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "ISRG",
+        "score": 78,
+        "price_at_entry": 436.87,
+        "ret_20d": -5.05
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "DASH",
+        "score": 71,
+        "price_at_entry": 190.07,
+        "ret_20d": -4.45
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "GH",
+        "score": 71,
+        "price_at_entry": 170.73,
+        "ret_20d": -4.25
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "CART",
+        "score": 98,
+        "price_at_entry": 57.59,
+        "ret_20d": -1.53
+      },
+      {
+        "date": "2026-11-03",
+        "ticker": "SHOP",
+        "score": 74,
+        "price_at_entry": 156.22,
+        "ret_20d": -1.0
+      }
+    ]
   }
 }
