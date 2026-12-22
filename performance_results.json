@@ -1,1038 +1,6 @@
 {
-  "generated_at": "2026-12-18T23:54:24",
+  "generated_at": "2026-12-22T02:24:20",
   "signals": [
-    {
-      "date": "2026-11-18",
-      "ticker": "FROG",
-      "score": 98,
-      "price_at_entry": 105.1,
-      "pct_above_ma150": 24.89,
-      "rsi": 54.4,
-      "vol_ratio": 1.31,
-      "rs_vs_spy": 1.2,
-      "is_recent_breakout": true,
-      "kind": "breakout",
-      "ret_1d": -4.47,
-      "ret_5d": -8.33,
-      "ret_20d": 3.54,
-      "max_drawdown_20d": -11.73,
-      "max_gain_20d": 5.0
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "AMD",
-      "score": 63,
-      "price_at_entry": 503.41,
-      "pct_above_ma150": 1.15,
-      "rsi": 46.6,
-      "vol_ratio": 1.3,
-      "rs_vs_spy": 1.09,
-      "is_recent_breakout": true,
-      "kind": "breakout",
-      "ret_1d": -7.72,
-      "ret_5d": -23.41,
-      "ret_20d": -4.33,
-      "max_drawdown_20d": -23.41,
-      "max_gain_20d": 0.0
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "MDLZ",
-      "score": 112,
-      "price_at_entry": 66.75,
-      "pct_above_ma150": 9.22,
-      "rsi": 59.5,
-      "vol_ratio": 1.57,
-      "rs_vs_spy": 1.12,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.32,
-      "ret_5d": 1.86,
-      "ret_20d": -5.93,
-      "max_drawdown_20d": -5.98,
-      "max_gain_20d": 1.86
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "ROKU",
-      "score": 99,
-      "price_at_entry": 160.52,
-      "pct_above_ma150": 14.07,
-      "rsi": 61.0,
-      "vol_ratio": 4.6,
-      "rs_vs_spy": 1.1,
-      "is_recent_breakout": false,
-      "kind": "watchlist"
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "XEL",
-      "score": 97,
-      "price_at_entry": 80.72,
-      "pct_above_ma150": 4.35,
-      "rsi": 62.5,
-      "vol_ratio": 2.59,
-      "rs_vs_spy": 1.07,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.48,
-      "ret_5d": 0.57,
-      "ret_20d": -3.83,
-      "max_drawdown_20d": -6.37,
-      "max_gain_20d": 2.18
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "CART",
-      "score": 89,
-      "price_at_entry": 58.52,
-      "pct_above_ma150": 24.74,
-      "rsi": 63.0,
-      "vol_ratio": 1.07,
-      "rs_vs_spy": 1.25,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.4,
-      "ret_5d": -1.67,
-      "ret_20d": -4.06,
-      "max_drawdown_20d": -4.53,
-      "max_gain_20d": 0.0
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "ADP",
-      "score": 84,
-      "price_at_entry": 308.29,
-      "pct_above_ma150": 22.06,
-      "rsi": 61.9,
-      "vol_ratio": 1.04,
-      "rs_vs_spy": 1.2,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.43,
-      "ret_5d": 3.65,
-      "ret_20d": 0.91,
-      "max_drawdown_20d": -1.43,
-      "max_gain_20d": 5.34
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "REGN",
-      "score": 80,
-      "price_at_entry": 957.76,
-      "pct_above_ma150": 28.97,
-      "rsi": 68.3,
-      "vol_ratio": 1.1,
-      "rs_vs_spy": 1.24,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -2.35,
-      "ret_5d": 3.95,
-      "ret_20d": 8.38,
-      "max_drawdown_20d": -2.53,
-      "max_gain_20d": 12.27
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "KDP",
-      "score": 79,
-      "price_at_entry": 34.79,
-      "pct_above_ma150": 11.48,
-      "rsi": 48.1,
-      "vol_ratio": 1.35,
-      "rs_vs_spy": 1.19,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.71,
-      "ret_5d": 1.77,
-      "ret_20d": -6.37,
-      "max_drawdown_20d": -7.74,
-      "max_gain_20d": 2.26
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "GILD",
-      "score": 78,
-      "price_at_entry": 170.26,
-      "pct_above_ma150": 21.35,
-      "rsi": 61.9,
-      "vol_ratio": 1.02,
-      "rs_vs_spy": 1.25,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.45,
-      "ret_5d": 4.59,
-      "ret_20d": -8.06,
-      "max_drawdown_20d": -8.14,
-      "max_gain_20d": 5.51
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "VRSK",
-      "score": 78,
-      "price_at_entry": 205.31,
-      "pct_above_ma150": 11.9,
-      "rsi": 57.7,
-      "vol_ratio": 2.13,
-      "rs_vs_spy": 1.2,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -0.88,
-      "ret_5d": 1.21,
-      "ret_20d": 1.51,
-      "max_drawdown_20d": -2.74,
-      "max_gain_20d": 4.71
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "VRTX",
-      "score": 78,
-      "price_at_entry": 534.2,
-      "pct_above_ma150": 8.77,
-      "rsi": 50.4,
-      "vol_ratio": 1.16,
-      "rs_vs_spy": 1.06,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -2.94,
-      "ret_5d": 5.16,
-      "ret_20d": -1.51,
-      "max_drawdown_20d": -3.99,
-      "max_gain_20d": 5.16
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "INCY",
-      "score": 70,
-      "price_at_entry": 119.09,
-      "pct_above_ma150": 5.32,
-      "rsi": 50.3,
-      "vol_ratio": 1.29,
-      "rs_vs_spy": 1.01,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.64,
-      "ret_5d": 3.86,
-      "ret_20d": 0.48,
-      "max_drawdown_20d": -2.69,
-      "max_gain_20d": 4.93
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "COST",
-      "score": 69,
-      "price_at_entry": 1110.08,
-      "pct_above_ma150": 14.5,
-      "rsi": 75.4,
-      "vol_ratio": 1.35,
-      "rs_vs_spy": 1.21,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -0.25,
-      "ret_5d": 1.89,
-      "ret_20d": -4.4,
-      "max_drawdown_20d": -5.14,
-      "max_gain_20d": 3.6
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "DOCU",
-      "score": 66,
-      "price_at_entry": 75.93,
-      "pct_above_ma150": 28.25,
-      "rsi": 44.3,
-      "vol_ratio": 1.33,
-      "rs_vs_spy": 1.32,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.98,
-      "ret_5d": 5.45,
-      "ret_20d": 2.27,
-      "max_drawdown_20d": -2.64,
-      "max_gain_20d": 15.9
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "FOXA",
-      "score": 65,
-      "price_at_entry": 66.66,
-      "pct_above_ma150": 6.47,
-      "rsi": 51.7,
-      "vol_ratio": 1.33,
-      "rs_vs_spy": 1.01,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -2.91,
-      "ret_5d": -1.52,
-      "ret_20d": 4.34,
-      "max_drawdown_20d": -4.14,
-      "max_gain_20d": 8.23
-    },
-    {
-      "date": "2026-11-18",
-      "ticker": "TME",
-      "score": 60,
-      "price_at_entry": 9.47,
-      "pct_above_ma150": 7.36,
-      "rsi": 63.9,
-      "vol_ratio": 2.12,
-      "rs_vs_spy": 1.13,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -2.35,
-      "ret_5d": 2.03,
-      "ret_20d": 10.59,
-      "max_drawdown_20d": -4.71,
-      "max_gain_20d": 14.01
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "FROG",
-      "score": 103,
-      "price_at_entry": 105.1,
-      "pct_above_ma150": 24.89,
-      "rsi": 54.4,
-      "vol_ratio": 1.31,
-      "rs_vs_spy": 1.2,
-      "is_recent_breakout": true,
-      "kind": "breakout",
-      "ret_1d": -7.6,
-      "ret_5d": 2.06,
-      "ret_20d": 10.27,
-      "max_drawdown_20d": -7.6,
-      "max_gain_20d": 9.91
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "AMD",
-      "score": 68,
-      "price_at_entry": 503.41,
-      "pct_above_ma150": 1.15,
-      "rsi": 46.6,
-      "vol_ratio": 1.32,
-      "rs_vs_spy": 1.09,
-      "is_recent_breakout": true,
-      "kind": "breakout",
-      "ret_1d": -13.25,
-      "ret_5d": -13.22,
-      "ret_20d": 4.83,
-      "max_drawdown_20d": -17.0,
-      "max_gain_20d": 3.68
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "MDLZ",
-      "score": 104,
-      "price_at_entry": 66.75,
-      "pct_above_ma150": 9.22,
-      "rsi": 59.5,
-      "vol_ratio": 1.57,
-      "rs_vs_spy": 1.12,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.9,
-      "ret_5d": 3.17,
-      "ret_20d": -3.93,
-      "max_drawdown_20d": -4.72,
-      "max_gain_20d": 3.23
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "ADP",
-      "score": 89,
-      "price_at_entry": 308.29,
-      "pct_above_ma150": 22.06,
-      "rsi": 61.9,
-      "vol_ratio": 1.04,
-      "rs_vs_spy": 1.2,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.17,
-      "ret_5d": 6.06,
-      "ret_20d": 3.89,
-      "max_drawdown_20d": 0.0,
-      "max_gain_20d": 6.87
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "CART",
-      "score": 89,
-      "price_at_entry": 58.52,
-      "pct_above_ma150": 24.74,
-      "rsi": 63.0,
-      "vol_ratio": 1.07,
-      "rs_vs_spy": 1.25,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -0.92,
-      "ret_5d": -0.41,
-      "ret_20d": -2.61,
-      "max_drawdown_20d": -3.18,
-      "max_gain_20d": 0.0
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "XEL",
-      "score": 89,
-      "price_at_entry": 80.72,
-      "pct_above_ma150": 4.35,
-      "rsi": 62.5,
-      "vol_ratio": 2.59,
-      "rs_vs_spy": 1.07,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -0.2,
-      "ret_5d": 2.53,
-      "ret_20d": -1.89,
-      "max_drawdown_20d": -4.97,
-      "max_gain_20d": 3.71
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "VRSK",
-      "score": 78,
-      "price_at_entry": 205.31,
-      "pct_above_ma150": 11.9,
-      "rsi": 57.7,
-      "vol_ratio": 2.13,
-      "rs_vs_spy": 1.2,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.78,
-      "ret_5d": 1.62,
-      "ret_20d": 3.43,
-      "max_drawdown_20d": -1.88,
-      "max_gain_20d": 5.65
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "REGN",
-      "score": 72,
-      "price_at_entry": 957.76,
-      "pct_above_ma150": 28.97,
-      "rsi": 68.3,
-      "vol_ratio": 1.1,
-      "rs_vs_spy": 1.24,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -0.19,
-      "ret_5d": 7.56,
-      "ret_20d": 11.65,
-      "max_drawdown_20d": -0.19,
-      "max_gain_20d": 14.97
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "DOCU",
-      "score": 71,
-      "price_at_entry": 75.93,
-      "pct_above_ma150": 28.25,
-      "rsi": 44.3,
-      "vol_ratio": 1.33,
-      "rs_vs_spy": 1.32,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -0.67,
-      "ret_5d": 7.53,
-      "ret_20d": 7.43,
-      "max_drawdown_20d": -0.67,
-      "max_gain_20d": 18.25
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "KDP",
-      "score": 71,
-      "price_at_entry": 34.79,
-      "pct_above_ma150": 11.48,
-      "rsi": 48.1,
-      "vol_ratio": 1.35,
-      "rs_vs_spy": 1.19,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 1.25,
-      "ret_5d": 3.02,
-      "ret_20d": -3.17,
-      "max_drawdown_20d": -6.13,
-      "max_gain_20d": 4.04
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "FOXA",
-      "score": 70,
-      "price_at_entry": 66.66,
-      "pct_above_ma150": 6.47,
-      "rsi": 51.7,
-      "vol_ratio": 1.33,
-      "rs_vs_spy": 1.01,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.27,
-      "ret_5d": 2.98,
-      "ret_20d": 7.38,
-      "max_drawdown_20d": -1.27,
-      "max_gain_20d": 11.47
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "GILD",
-      "score": 70,
-      "price_at_entry": 170.26,
-      "pct_above_ma150": 21.35,
-      "rsi": 61.9,
-      "vol_ratio": 1.02,
-      "rs_vs_spy": 1.25,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -0.06,
-      "ret_5d": 6.29,
-      "ret_20d": -5.5,
-      "max_drawdown_20d": -6.79,
-      "max_gain_20d": 7.06
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "VRTX",
-      "score": 70,
-      "price_at_entry": 534.2,
-      "pct_above_ma150": 8.77,
-      "rsi": 50.4,
-      "vol_ratio": 1.16,
-      "rs_vs_spy": 1.06,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.08,
-      "ret_5d": 2.67,
-      "ret_20d": 0.83,
-      "max_drawdown_20d": -1.08,
-      "max_gain_20d": 8.35
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "TME",
-      "score": 65,
-      "price_at_entry": 9.47,
-      "pct_above_ma150": 7.36,
-      "rsi": 63.9,
-      "vol_ratio": 2.12,
-      "rs_vs_spy": 1.13,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -2.41,
-      "ret_5d": 10.62,
-      "ret_20d": 13.58,
-      "max_drawdown_20d": -2.41,
-      "max_gain_20d": 16.76
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "INCY",
-      "score": 62,
-      "price_at_entry": 119.09,
-      "pct_above_ma150": 5.32,
-      "rsi": 50.3,
-      "vol_ratio": 1.29,
-      "rs_vs_spy": 1.01,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.07,
-      "ret_5d": 5.83,
-      "ret_20d": 1.28,
-      "max_drawdown_20d": -1.07,
-      "max_gain_20d": 6.68
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "COST",
-      "score": 61,
-      "price_at_entry": 1110.08,
-      "pct_above_ma150": 14.5,
-      "rsi": 75.4,
-      "vol_ratio": 1.35,
-      "rs_vs_spy": 1.21,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.76,
-      "ret_5d": 3.18,
-      "ret_20d": -2.15,
-      "max_drawdown_20d": -4.9,
-      "max_gain_20d": 3.86
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "FROG",
-      "score": 120,
-      "price_at_entry": 114.38,
-      "pct_above_ma150": 35.16,
-      "rsi": 60.1,
-      "vol_ratio": 1.58,
-      "rs_vs_spy": 1.32,
-      "is_recent_breakout": true,
-      "kind": "breakout",
-      "ret_1d": 5.64,
-      "ret_5d": 15.77
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "AMD",
-      "score": 88,
-      "price_at_entry": 530.14,
-      "pct_above_ma150": 6.16,
-      "rsi": 50.3,
-      "vol_ratio": 1.23,
-      "rs_vs_spy": 1.19,
-      "is_recent_breakout": true,
-      "kind": "breakout",
-      "ret_1d": 6.85,
-      "ret_5d": 0.8
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "NET",
-      "score": 78,
-      "price_at_entry": 300.91,
-      "pct_above_ma150": 9.33,
-      "rsi": 49.6,
-      "vol_ratio": 1.11,
-      "rs_vs_spy": 1.08,
-      "is_recent_breakout": true,
-      "kind": "breakout",
-      "ret_1d": 5.88,
-      "ret_5d": 20.65
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "MDLZ",
-      "score": 89,
-      "price_at_entry": 66.57,
-      "pct_above_ma150": 8.81,
-      "rsi": 58.5,
-      "vol_ratio": 1.22,
-      "rs_vs_spy": 1.1,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -0.05,
-      "ret_5d": 1.03
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "RPRX",
-      "score": 85,
-      "price_at_entry": 68.67,
-      "pct_above_ma150": 19.2,
-      "rsi": 67.8,
-      "vol_ratio": 1.05,
-      "rs_vs_spy": 1.17,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 1.65,
-      "ret_5d": 1.53
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "XEL",
-      "score": 74,
-      "price_at_entry": 80.65,
-      "pct_above_ma150": 4.26,
-      "rsi": 61.9,
-      "vol_ratio": 1.25,
-      "rs_vs_spy": 1.08,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 1.53,
-      "ret_5d": 1.87
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "HAS",
-      "score": 72,
-      "price_at_entry": 118.64,
-      "pct_above_ma150": 27.46,
-      "rsi": 62.4,
-      "vol_ratio": 1.1,
-      "rs_vs_spy": 1.34,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 1.0,
-      "ret_5d": -0.31
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "DOCU",
-      "score": 71,
-      "price_at_entry": 76.58,
-      "pct_above_ma150": 28.9,
-      "rsi": 46.2,
-      "vol_ratio": 1.08,
-      "rs_vs_spy": 1.3,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 3.33,
-      "ret_5d": 3.74
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "KDP",
-      "score": 71,
-      "price_at_entry": 35.01,
-      "pct_above_ma150": 11.96,
-      "rsi": 49.2,
-      "vol_ratio": 1.11,
-      "rs_vs_spy": 1.19,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 1.69,
-      "ret_5d": -2.1
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "CRWD",
-      "score": 66,
-      "price_at_entry": 237.03,
-      "pct_above_ma150": 18.92,
-      "rsi": 50.0,
-      "vol_ratio": 1.25,
-      "rs_vs_spy": 1.24,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -8.92,
-      "ret_5d": 2.53
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "OKTA",
-      "score": 66,
-      "price_at_entry": 195.61,
-      "pct_above_ma150": 32.03,
-      "rsi": 52.4,
-      "vol_ratio": 1.25,
-      "rs_vs_spy": 1.46,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 7.74,
-      "ret_5d": 12.92
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "TME",
-      "score": 65,
-      "price_at_entry": 9.35,
-      "pct_above_ma150": 6.06,
-      "rsi": 60.5,
-      "vol_ratio": 2.25,
-      "rs_vs_spy": 1.09,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.67,
-      "ret_5d": 15.15
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "S",
-      "score": 63,
-      "price_at_entry": 23.34,
-      "pct_above_ma150": 18.16,
-      "rsi": 51.1,
-      "vol_ratio": 1.05,
-      "rs_vs_spy": 1.15,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 6.9,
-      "ret_5d": 13.01
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "PANW",
-      "score": 61,
-      "price_at_entry": 339.92,
-      "pct_above_ma150": 6.49,
-      "rsi": 47.7,
-      "vol_ratio": 2.76,
-      "rs_vs_spy": 0.99,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 2.94,
-      "ret_5d": 17.66
-    },
-    {
-      "date": "2026-11-20",
-      "ticker": "FOXA",
-      "score": 60,
-      "price_at_entry": 65.63,
-      "pct_above_ma150": 4.81,
-      "rsi": 48.8,
-      "vol_ratio": 1.14,
-      "rs_vs_spy": 1.02,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 1.75,
-      "ret_5d": 6.23
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "INSM",
-      "score": 94,
-      "price_at_entry": 144.46,
-      "pct_above_ma150": 27.21,
-      "rsi": 77.4,
-      "vol_ratio": 4.34,
-      "rs_vs_spy": 1.23,
-      "is_recent_breakout": true,
-      "kind": "breakout",
-      "ret_1d": 14.13,
-      "ret_5d": 14.62
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "NET",
-      "score": 88,
-      "price_at_entry": 303.68,
-      "pct_above_ma150": 10.06,
-      "rsi": 50.4,
-      "vol_ratio": 1.35,
-      "rs_vs_spy": 1.16,
-      "is_recent_breakout": true,
-      "kind": "breakout",
-      "ret_1d": -1.32,
-      "ret_5d": 14.21
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "MDLZ",
-      "score": 89,
-      "price_at_entry": 65.69,
-      "pct_above_ma150": 7.26,
-      "rsi": 53.4,
-      "vol_ratio": 1.44,
-      "rs_vs_spy": 1.1,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 1.15,
-      "ret_5d": 0.39
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "FROG",
-      "score": 86,
-      "price_at_entry": 109.27,
-      "pct_above_ma150": 28.46,
-      "rsi": 56.0,
-      "vol_ratio": 1.49,
-      "rs_vs_spy": 1.29,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -1.96,
-      "ret_5d": 6.05
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "RPRX",
-      "score": 85,
-      "price_at_entry": 67.72,
-      "pct_above_ma150": 17.3,
-      "rsi": 60.9,
-      "vol_ratio": 1.01,
-      "rs_vs_spy": 1.19,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 2.49,
-      "ret_5d": 0.32
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "OKTA",
-      "score": 81,
-      "price_at_entry": 206.85,
-      "pct_above_ma150": 38.78,
-      "rsi": 57.6,
-      "vol_ratio": 1.44,
-      "rs_vs_spy": 1.64,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -3.96,
-      "ret_5d": 0.0
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "PANW",
-      "score": 81,
-      "price_at_entry": 361.73,
-      "pct_above_ma150": 12.87,
-      "rsi": 54.6,
-      "vol_ratio": 2.93,
-      "rs_vs_spy": 1.1,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -0.12,
-      "ret_5d": 12.49
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "S",
-      "score": 78,
-      "price_at_entry": 24.01,
-      "pct_above_ma150": 21.15,
-      "rsi": 54.0,
-      "vol_ratio": 1.06,
-      "rs_vs_spy": 1.22,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": -2.0,
-      "ret_5d": 6.04
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "BIIB",
-      "score": 77,
-      "price_at_entry": 247.13,
-      "pct_above_ma150": 15.82,
-      "rsi": 51.4,
-      "vol_ratio": 1.05,
-      "rs_vs_spy": 1.23,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 4.83,
-      "ret_5d": -0.44
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "SBUX",
-      "score": 74,
-      "price_at_entry": 104.47,
-      "pct_above_ma150": 3.11,
-      "rsi": 50.8,
-      "vol_ratio": 1.4,
-      "rs_vs_spy": 1.07,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.02,
-      "ret_5d": 2.92
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "XEL",
-      "score": 74,
-      "price_at_entry": 79.46,
-      "pct_above_ma150": 2.72,
-      "rsi": 53.7,
-      "vol_ratio": 1.03,
-      "rs_vs_spy": 1.08,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.39,
-      "ret_5d": 0.76
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "KHC",
-      "score": 73,
-      "price_at_entry": 24.92,
-      "pct_above_ma150": 4.47,
-      "rsi": 55.0,
-      "vol_ratio": 1.17,
-      "rs_vs_spy": 1.05,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 1.87,
-      "ret_5d": -1.16
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "TME",
-      "score": 73,
-      "price_at_entry": 9.13,
-      "pct_above_ma150": 3.64,
-      "rsi": 54.8,
-      "vol_ratio": 1.63,
-      "rs_vs_spy": 1.1,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 2.34,
-      "ret_5d": 14.49
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "KDP",
-      "score": 71,
-      "price_at_entry": 34.41,
-      "pct_above_ma150": 9.85,
-      "rsi": 46.3,
-      "vol_ratio": 1.06,
-      "rs_vs_spy": 1.16,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 1.04,
-      "ret_5d": -2.91
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "SPOT",
-      "score": 65,
-      "price_at_entry": 583.85,
-      "pct_above_ma150": 14.74,
-      "rsi": 50.9,
-      "vol_ratio": 1.27,
-      "rs_vs_spy": 1.16,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 2.39,
-      "ret_5d": 6.73
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "CRWD",
-      "score": 63,
-      "price_at_entry": 243.46,
-      "pct_above_ma150": 21.58,
-      "rsi": 53.4,
-      "vol_ratio": 1.19,
-      "rs_vs_spy": 1.36,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.9,
-      "ret_5d": 11.48
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "VRSK",
-      "score": 63,
-      "price_at_entry": 200.52,
-      "pct_above_ma150": 9.09,
-      "rsi": 52.8,
-      "vol_ratio": 1.03,
-      "rs_vs_spy": 1.14,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 2.03,
-      "ret_5d": 0.85
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "PDD",
-      "score": 62,
-      "price_at_entry": 86.0,
-      "pct_above_ma150": 1.06,
-      "rsi": 64.0,
-      "vol_ratio": 3.8,
-      "rs_vs_spy": 1.02,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.09,
-      "ret_5d": 1.79
-    },
-    {
-      "date": "2026-11-21",
-      "ticker": "WTW",
-      "score": 62,
-      "price_at_entry": 331.26,
-      "pct_above_ma150": 11.39,
-      "rsi": 55.7,
-      "vol_ratio": 1.01,
-      "rs_vs_spy": 1.04,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 3.27,
-      "ret_5d": 4.03
-    },
     {
       "date": "2026-11-24",
       "ticker": "DLTR",
@@ -4566,7 +3534,8 @@
       "rs_vs_spy": 1.2,
       "is_recent_breakout": true,
       "kind": "breakout",
-      "ret_1d": 1.92
+      "ret_1d": 1.92,
+      "ret_5d": 15.89
     },
     {
       "date": "2026-12-12",
@@ -4579,7 +3548,8 @@
       "rs_vs_spy": 1.27,
       "is_recent_breakout": true,
       "kind": "breakout",
-      "ret_1d": 1.59
+      "ret_1d": 1.59,
+      "ret_5d": 1.93
     },
     {
       "date": "2026-12-12",
@@ -4592,7 +3562,8 @@
       "rs_vs_spy": 1.14,
       "is_recent_breakout": true,
       "kind": "breakout",
-      "ret_1d": -0.48
+      "ret_1d": -0.48,
+      "ret_5d": 10.49
     },
     {
       "date": "2026-12-12",
@@ -4605,7 +3576,8 @@
       "rs_vs_spy": 1.35,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 2.61
+      "ret_1d": 2.61,
+      "ret_5d": 5.74
     },
     {
       "date": "2026-12-12",
@@ -4618,7 +3590,8 @@
       "rs_vs_spy": 1.41,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -1.37
+      "ret_1d": -1.37,
+      "ret_5d": -10.75
     },
     {
       "date": "2026-12-12",
@@ -4631,7 +3604,8 @@
       "rs_vs_spy": 1.35,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -2.43
+      "ret_1d": -2.43,
+      "ret_5d": -0.29
     },
     {
       "date": "2026-12-12",
@@ -4644,7 +3618,8 @@
       "rs_vs_spy": 1.35,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -2.79
+      "ret_1d": -2.79,
+      "ret_5d": -2.03
     },
     {
       "date": "2026-12-12",
@@ -4657,7 +3632,8 @@
       "rs_vs_spy": 1.5,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -1.97
+      "ret_1d": -1.97,
+      "ret_5d": -0.98
     },
     {
       "date": "2026-12-12",
@@ -4670,7 +3646,8 @@
       "rs_vs_spy": 1.17,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -0.66
+      "ret_1d": -0.66,
+      "ret_5d": 2.87
     },
     {
       "date": "2026-12-12",
@@ -4683,7 +3660,8 @@
       "rs_vs_spy": 1.29,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 2.34
+      "ret_1d": 2.34,
+      "ret_5d": 15.84
     },
     {
       "date": "2026-12-12",
@@ -4696,7 +3674,8 @@
       "rs_vs_spy": 1.15,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -0.22
+      "ret_1d": -0.22,
+      "ret_5d": 9.61
     },
     {
       "date": "2026-12-12",
@@ -4709,7 +3688,8 @@
       "rs_vs_spy": 1.44,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 2.21
+      "ret_1d": 2.21,
+      "ret_5d": 14.68
     },
     {
       "date": "2026-12-12",
@@ -4722,7 +3702,8 @@
       "rs_vs_spy": 1.2,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -3.05
+      "ret_1d": -3.05,
+      "ret_5d": -0.32
     },
     {
       "date": "2026-12-12",
@@ -4735,7 +3716,8 @@
       "rs_vs_spy": 1.26,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -2.49
+      "ret_1d": -2.49,
+      "ret_5d": -0.21
     },
     {
       "date": "2026-12-12",
@@ -4748,7 +3730,8 @@
       "rs_vs_spy": 1.11,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -1.77
+      "ret_1d": -1.77,
+      "ret_5d": 3.97
     },
     {
       "date": "2026-12-12",
@@ -4761,7 +3744,8 @@
       "rs_vs_spy": 1.28,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -2.87
+      "ret_1d": -2.87,
+      "ret_5d": -2.75
     },
     {
       "date": "2026-12-12",
@@ -4774,7 +3758,8 @@
       "rs_vs_spy": 1.2,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -1.1
+      "ret_1d": -1.1,
+      "ret_5d": 2.64
     },
     {
       "date": "2026-12-12",
@@ -4787,7 +3772,8 @@
       "rs_vs_spy": 1.41,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -5.3
+      "ret_1d": -5.3,
+      "ret_5d": 1.96
     },
     {
       "date": "2026-12-12",
@@ -4800,7 +3786,8 @@
       "rs_vs_spy": 1.43,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 1.52
+      "ret_1d": 1.52,
+      "ret_5d": -3.05
     },
     {
       "date": "2026-12-12",
@@ -4813,7 +3800,8 @@
       "rs_vs_spy": 1.3,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -1.91
+      "ret_1d": -1.91,
+      "ret_5d": -2.2
     },
     {
       "date": "2026-12-12",
@@ -4826,7 +3814,8 @@
       "rs_vs_spy": 1.25,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -0.06
+      "ret_1d": -0.06,
+      "ret_5d": 9.92
     },
     {
       "date": "2026-12-12",
@@ -4839,7 +3828,8 @@
       "rs_vs_spy": 1.7,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": 1.63
+      "ret_1d": 1.63,
+      "ret_5d": 10.75
     },
     {
       "date": "2026-12-12",
@@ -4852,7 +3842,8 @@
       "rs_vs_spy": 1.29,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -2.39
+      "ret_1d": -2.39,
+      "ret_5d": -0.58
     },
     {
       "date": "2026-12-12",
@@ -4865,7 +3856,8 @@
       "rs_vs_spy": 1.3,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": -0.62
+      "ret_1d": -0.62,
+      "ret_5d": 0.21
     },
     {
       "date": "2026-12-16",
@@ -5384,7 +4376,8 @@
       "vol_ratio": 2.37,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": 3.47
     },
     {
       "date": "2026-12-18",
@@ -5396,7 +4389,8 @@
       "vol_ratio": 1.44,
       "rs_vs_spy": 1.34,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": 6.8
     },
     {
       "date": "2026-12-18",
@@ -5408,7 +4402,8 @@
       "vol_ratio": 1.89,
       "rs_vs_spy": 1.31,
       "is_recent_breakout": true,
-      "kind": "breakout"
+      "kind": "breakout",
+      "ret_1d": -1.73
     },
     {
       "date": "2026-12-18",
@@ -5420,7 +4415,8 @@
       "vol_ratio": 1.72,
       "rs_vs_spy": 1.38,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.0
     },
     {
       "date": "2026-12-18",
@@ -5432,7 +4428,8 @@
       "vol_ratio": 1.97,
       "rs_vs_spy": 1.4,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.19
     },
     {
       "date": "2026-12-18",
@@ -5444,7 +4441,8 @@
       "vol_ratio": 1.53,
       "rs_vs_spy": 1.58,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.12
     },
     {
       "date": "2026-12-18",
@@ -5456,7 +4454,8 @@
       "vol_ratio": 2.72,
       "rs_vs_spy": 1.45,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.2
     },
     {
       "date": "2026-12-18",
@@ -5468,7 +4467,8 @@
       "vol_ratio": 2.67,
       "rs_vs_spy": 1.45,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.46
     },
     {
       "date": "2026-12-18",
@@ -5480,7 +4480,8 @@
       "vol_ratio": 3.06,
       "rs_vs_spy": 1.3,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.14
     },
     {
       "date": "2026-12-18",
@@ -5492,7 +4493,8 @@
       "vol_ratio": 2.03,
       "rs_vs_spy": 1.41,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -3.73
     },
     {
       "date": "2026-12-18",
@@ -5504,7 +4506,8 @@
       "vol_ratio": 1.83,
       "rs_vs_spy": 1.2,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.36
     },
     {
       "date": "2026-12-18",
@@ -5516,7 +4519,8 @@
       "vol_ratio": 1.7,
       "rs_vs_spy": 1.64,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.04
     },
     {
       "date": "2026-12-18",
@@ -5528,7 +4532,8 @@
       "vol_ratio": 1.57,
       "rs_vs_spy": 1.36,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.26
     },
     {
       "date": "2026-12-18",
@@ -5540,7 +4545,8 @@
       "vol_ratio": 2.28,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.44
     },
     {
       "date": "2026-12-18",
@@ -5552,7 +4558,8 @@
       "vol_ratio": 1.93,
       "rs_vs_spy": 1.34,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.17
     },
     {
       "date": "2026-12-18",
@@ -5564,7 +4571,8 @@
       "vol_ratio": 2.26,
       "rs_vs_spy": 1.12,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.38
     },
     {
       "date": "2026-12-18",
@@ -5576,7 +4584,8 @@
       "vol_ratio": 2.34,
       "rs_vs_spy": 1.22,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.29
     },
     {
       "date": "2026-12-18",
@@ -5588,7 +4597,8 @@
       "vol_ratio": 3.94,
       "rs_vs_spy": 1.11,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 4.87
     },
     {
       "date": "2026-12-18",
@@ -5600,7 +4610,8 @@
       "vol_ratio": 1.83,
       "rs_vs_spy": 1.11,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 4.88
     },
     {
       "date": "2026-12-18",
@@ -5612,7 +4623,8 @@
       "vol_ratio": 2.48,
       "rs_vs_spy": 1.35,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 4.79
     },
     {
       "date": "2026-12-18",
@@ -5624,7 +4636,8 @@
       "vol_ratio": 3.13,
       "rs_vs_spy": 1.17,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.8
     },
     {
       "date": "2026-12-18",
@@ -5636,7 +4649,8 @@
       "vol_ratio": 1.52,
       "rs_vs_spy": 1.21,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 6.18
     },
     {
       "date": "2026-12-18",
@@ -5648,7 +4662,8 @@
       "vol_ratio": 1.97,
       "rs_vs_spy": 1.15,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.37
     },
     {
       "date": "2026-12-18",
@@ -5660,7 +4675,8 @@
       "vol_ratio": 3.21,
       "rs_vs_spy": 1.28,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.03
     },
     {
       "date": "2026-12-18",
@@ -5672,7 +4688,8 @@
       "vol_ratio": 3.34,
       "rs_vs_spy": 1.18,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.29
     },
     {
       "date": "2026-12-18",
@@ -5684,7 +4701,8 @@
       "vol_ratio": 2.55,
       "rs_vs_spy": 1.21,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.05
     },
     {
       "date": "2026-12-18",
@@ -5696,7 +4714,8 @@
       "vol_ratio": 1.69,
       "rs_vs_spy": 1.03,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.6
     },
     {
       "date": "2026-12-18",
@@ -5708,7 +4727,8 @@
       "vol_ratio": 1.78,
       "rs_vs_spy": 1.17,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.99
     },
     {
       "date": "2026-12-18",
@@ -5720,7 +4740,8 @@
       "vol_ratio": 2.43,
       "rs_vs_spy": 1.24,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.47
     },
     {
       "date": "2026-12-18",
@@ -5732,7 +4753,8 @@
       "vol_ratio": 1.57,
       "rs_vs_spy": 1.3,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.41
     },
     {
       "date": "2026-12-18",
@@ -5744,7 +4766,8 @@
       "vol_ratio": 1.29,
       "rs_vs_spy": 1.29,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.16
     },
     {
       "date": "2026-12-18",
@@ -5756,7 +4779,8 @@
       "vol_ratio": 2.61,
       "rs_vs_spy": 1.19,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.64
     },
     {
       "date": "2026-12-18",
@@ -5768,7 +4792,8 @@
       "vol_ratio": 2.41,
       "rs_vs_spy": 1.03,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 3.63
     },
     {
       "date": "2026-12-18",
@@ -5780,7 +4805,8 @@
       "vol_ratio": 2.46,
       "rs_vs_spy": 1.24,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.11
     },
     {
       "date": "2026-12-18",
@@ -5792,7 +4818,8 @@
       "vol_ratio": 1.96,
       "rs_vs_spy": 1.09,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.98
     },
     {
       "date": "2026-12-18",
@@ -5804,7 +4831,8 @@
       "vol_ratio": 1.21,
       "rs_vs_spy": 1.09,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 4.3
     },
     {
       "date": "2026-12-18",
@@ -5816,7 +4844,8 @@
       "vol_ratio": 1.78,
       "rs_vs_spy": 1.23,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -3.77
     },
     {
       "date": "2026-12-18",
@@ -5828,7 +4857,8 @@
       "vol_ratio": 1.6,
       "rs_vs_spy": 1.5,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -4.89
     },
     {
       "date": "2026-12-18",
@@ -5840,7 +4870,8 @@
       "vol_ratio": 1.03,
       "rs_vs_spy": 1.12,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.41
     },
     {
       "date": "2026-12-18",
@@ -5852,7 +4883,8 @@
       "vol_ratio": 3.42,
       "rs_vs_spy": 1.26,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.4
     },
     {
       "date": "2026-12-18",
@@ -5864,7 +4896,8 @@
       "vol_ratio": 2.08,
       "rs_vs_spy": 1.25,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.0
     },
     {
       "date": "2026-12-18",
@@ -5876,7 +4909,8 @@
       "vol_ratio": 1.8,
       "rs_vs_spy": 1.35,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -6.5
     },
     {
       "date": "2026-12-18",
@@ -5888,7 +4922,8 @@
       "vol_ratio": 1.22,
       "rs_vs_spy": 1.51,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.61
     },
     {
       "date": "2026-12-18",
@@ -5900,7 +4935,8 @@
       "vol_ratio": 1.19,
       "rs_vs_spy": 1.02,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 1.86
     },
     {
       "date": "2026-12-18",
@@ -5912,7 +4948,8 @@
       "vol_ratio": 1.01,
       "rs_vs_spy": 1.57,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 8.67
     },
     {
       "date": "2026-12-18",
@@ -5924,7 +4961,8 @@
       "vol_ratio": 1.27,
       "rs_vs_spy": 1.4,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.83
     },
     {
       "date": "2026-12-18",
@@ -5936,7 +4974,8 @@
       "vol_ratio": 2.4,
       "rs_vs_spy": 1.13,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.58
     },
     {
       "date": "2026-12-18",
@@ -5948,7 +4987,8 @@
       "vol_ratio": 1.52,
       "rs_vs_spy": 1.26,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.45
     },
     {
       "date": "2026-12-18",
@@ -5960,7 +5000,8 @@
       "vol_ratio": 2.47,
       "rs_vs_spy": 1.1,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.32
     },
     {
       "date": "2026-12-18",
@@ -5972,7 +5013,8 @@
       "vol_ratio": 1.18,
       "rs_vs_spy": 1.22,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.24
     },
     {
       "date": "2026-12-18",
@@ -5984,7 +5026,8 @@
       "vol_ratio": 1.66,
       "rs_vs_spy": 1.32,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.95
     },
     {
       "date": "2026-12-18",
@@ -5996,7 +5039,8 @@
       "vol_ratio": 2.73,
       "rs_vs_spy": 1.1,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.08
     },
     {
       "date": "2026-12-18",
@@ -6008,7 +5052,8 @@
       "vol_ratio": 2.88,
       "rs_vs_spy": 1.14,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.82
     },
     {
       "date": "2026-12-18",
@@ -6020,7 +5065,8 @@
       "vol_ratio": 1.55,
       "rs_vs_spy": 1.13,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.46
     },
     {
       "date": "2026-12-18",
@@ -6032,7 +5078,8 @@
       "vol_ratio": 2.62,
       "rs_vs_spy": 1.11,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.97
     },
     {
       "date": "2026-12-18",
@@ -6044,7 +5091,8 @@
       "vol_ratio": 3.23,
       "rs_vs_spy": 1.15,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.42
     },
     {
       "date": "2026-12-18",
@@ -6056,7 +5104,8 @@
       "vol_ratio": 2.82,
       "rs_vs_spy": 1.1,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.57
     },
     {
       "date": "2026-12-18",
@@ -6068,7 +5117,8 @@
       "vol_ratio": 2.39,
       "rs_vs_spy": 1.1,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.63
     },
     {
       "date": "2026-12-18",
@@ -6080,7 +5130,8 @@
       "vol_ratio": 1.86,
       "rs_vs_spy": 1.2,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.21
     },
     {
       "date": "2026-12-18",
@@ -6092,7 +5143,8 @@
       "vol_ratio": 1.34,
       "rs_vs_spy": 1.23,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 2.06
     },
     {
       "date": "2026-12-18",
@@ -6104,7 +5156,8 @@
       "vol_ratio": 2.53,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.92
     },
     {
       "date": "2026-12-18",
@@ -6116,7 +5169,8 @@
       "vol_ratio": 2.14,
       "rs_vs_spy": 1.03,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.18
     },
     {
       "date": "2026-12-18",
@@ -6128,7 +5182,8 @@
       "vol_ratio": 2.66,
       "rs_vs_spy": 1.05,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": 0.89
     },
     {
       "date": "2026-12-18",
@@ -6140,7 +5195,8 @@
       "vol_ratio": 1.86,
       "rs_vs_spy": 1.12,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -1.36
     },
     {
       "date": "2026-12-18",
@@ -6152,7 +5208,8 @@
       "vol_ratio": 2.86,
       "rs_vs_spy": 1.25,
       "is_recent_breakout": false,
-      "kind": "watchlist"
+      "kind": "watchlist",
+      "ret_1d": -0.46
     },
     {
       "date": "2026-12-18",
@@ -6164,203 +5221,236 @@
       "vol_ratio": 1.85,
       "rs_vs_spy": 1.16,
       "is_recent_breakout": false,
+      "kind": "watchlist",
+      "ret_1d": 1.3
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CHWY",
+      "score": 98,
+      "price_at_entry": 28.1,
+      "pct_above_ma150": 31.51,
+      "rsi": 70.8,
+      "vol_ratio": 1.49,
+      "rs_vs_spy": 1.43,
+      "is_recent_breakout": true,
+      "kind": "breakout"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CPRT",
+      "score": 80,
+      "price_at_entry": 33.43,
+      "pct_above_ma150": 10.41,
+      "rsi": 62.8,
+      "vol_ratio": 1.4,
+      "rs_vs_spy": 1.21,
+      "is_recent_breakout": true,
+      "kind": "breakout"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "BIIB",
+      "score": 104,
+      "price_at_entry": 298.74,
+      "pct_above_ma150": 32.27,
+      "rsi": 64.1,
+      "vol_ratio": 2.67,
+      "rs_vs_spy": 1.45,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "AMGN",
+      "score": 100,
+      "price_at_entry": 475.54,
+      "pct_above_ma150": 17.55,
+      "rsi": 56.1,
+      "vol_ratio": 3.06,
+      "rs_vs_spy": 1.29,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "SHOP",
+      "score": 100,
+      "price_at_entry": 173.65,
+      "pct_above_ma150": 25.41,
+      "rsi": 66.9,
+      "vol_ratio": 1.89,
+      "rs_vs_spy": 1.31,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "ABNB",
+      "score": 93,
+      "price_at_entry": 184.37,
+      "pct_above_ma150": 13.21,
+      "rsi": 53.8,
+      "vol_ratio": 2.28,
+      "rs_vs_spy": 1.16,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "ADP",
+      "score": 89,
+      "price_at_entry": 311.02,
+      "pct_above_ma150": 16.56,
+      "rsi": 53.7,
+      "vol_ratio": 2.55,
+      "rs_vs_spy": 1.2,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "AMZN",
+      "score": 82,
+      "price_at_entry": 264.38,
+      "pct_above_ma150": 4.07,
+      "rsi": 57.1,
+      "vol_ratio": 1.96,
+      "rs_vs_spy": 1.09,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "GTLB",
+      "score": 81,
+      "price_at_entry": 53.65,
+      "pct_above_ma150": 27.3,
+      "rsi": 59.1,
+      "vol_ratio": 1.07,
+      "rs_vs_spy": 1.12,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "FOX",
+      "score": 78,
+      "price_at_entry": 64.13,
+      "pct_above_ma150": 13.43,
+      "rsi": 63.2,
+      "vol_ratio": 1.13,
+      "rs_vs_spy": 1.16,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "HAS",
+      "score": 71,
+      "price_at_entry": 105.07,
+      "pct_above_ma150": 9.3,
+      "rsi": 35.2,
+      "vol_ratio": 1.84,
+      "rs_vs_spy": 1.26,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "RBLX",
+      "score": 70,
+      "price_at_entry": 78.08,
+      "pct_above_ma150": 59.58,
+      "rsi": 78.0,
+      "vol_ratio": 1.84,
+      "rs_vs_spy": 1.59,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "VRSK",
+      "score": 67,
+      "price_at_entry": 206.69,
+      "pct_above_ma150": 10.04,
+      "rsi": 53.7,
+      "vol_ratio": 1.0,
+      "rs_vs_spy": 1.26,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "AVGO",
+      "score": 64,
+      "price_at_entry": 390.33,
+      "pct_above_ma150": 6.45,
+      "rsi": 67.5,
+      "vol_ratio": 3.27,
+      "rs_vs_spy": 1.14,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "TME",
+      "score": 63,
+      "price_at_entry": 10.18,
+      "pct_above_ma150": 14.07,
+      "rsi": 56.2,
+      "vol_ratio": 1.16,
+      "rs_vs_spy": 1.3,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CSCO",
+      "score": 62,
+      "price_at_entry": 131.5,
+      "pct_above_ma150": 17.58,
+      "rsi": 76.4,
+      "vol_ratio": 1.36,
+      "rs_vs_spy": 1.24,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "MTCH",
+      "score": 62,
+      "price_at_entry": 43.97,
+      "pct_above_ma150": 10.79,
+      "rsi": 61.1,
+      "vol_ratio": 1.16,
+      "rs_vs_spy": 1.07,
+      "is_recent_breakout": false,
       "kind": "watchlist"
     }
   ],
   "summary": {
-    "total_signals": 448,
+    "total_signals": 398,
     "by_horizon": {
       "1d": {
         "n": 378,
-        "win_rate": 50.5,
-        "avg_return": 0.25,
-        "median_return": 0.04,
+        "win_rate": 52.1,
+        "avg_return": 0.35,
+        "median_return": 0.16,
         "best": 19.98,
-        "worst": -13.25,
-        "stdev": 3.41
+        "worst": -10.35,
+        "stdev": 3.18
       },
       "5d": {
-        "n": 315,
-        "win_rate": 54.0,
-        "avg_return": 1.38,
-        "median_return": 0.48,
+        "n": 273,
+        "win_rate": 47.6,
+        "avg_return": 0.96,
+        "median_return": -0.29,
         "best": 31.14,
-        "worst": -23.41,
-        "stdev": 7.79
-      },
-      "20d": {
-        "n": 32,
-        "win_rate": 56.2,
-        "avg_return": 1.21,
-        "median_return": 0.87,
-        "best": 13.58,
-        "worst": -8.06,
-        "stdev": 5.81
+        "worst": -19.27,
+        "stdev": 7.84
       }
     },
-    "by_score_band": {
-      "60-69": {
-        "n": 9,
-        "win_rate": 66.7,
-        "good_rate": 22.2,
-        "avg_return_20d": 2.89
-      },
-      "70-79": {
-        "n": 12,
-        "win_rate": 58.3,
-        "good_rate": 25.0,
-        "avg_return_20d": 0.68
-      },
-      "80+": {
-        "n": 11,
-        "win_rate": 45.5,
-        "good_rate": 18.2,
-        "avg_return_20d": 0.43
-      }
-    },
-    "top_winners": [
-      {
-        "date": "2026-11-19",
-        "ticker": "TME",
-        "score": 65,
-        "price_at_entry": 9.47,
-        "ret_20d": 13.58
-      },
-      {
-        "date": "2026-11-19",
-        "ticker": "REGN",
-        "score": 72,
-        "price_at_entry": 957.76,
-        "ret_20d": 11.65
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "TME",
-        "score": 60,
-        "price_at_entry": 9.47,
-        "ret_20d": 10.59
-      },
-      {
-        "date": "2026-11-19",
-        "ticker": "FROG",
-        "score": 103,
-        "price_at_entry": 105.1,
-        "ret_20d": 10.27
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "REGN",
-        "score": 80,
-        "price_at_entry": 957.76,
-        "ret_20d": 8.38
-      },
-      {
-        "date": "2026-11-19",
-        "ticker": "DOCU",
-        "score": 71,
-        "price_at_entry": 75.93,
-        "ret_20d": 7.43
-      },
-      {
-        "date": "2026-11-19",
-        "ticker": "FOXA",
-        "score": 70,
-        "price_at_entry": 66.66,
-        "ret_20d": 7.38
-      },
-      {
-        "date": "2026-11-19",
-        "ticker": "AMD",
-        "score": 68,
-        "price_at_entry": 503.41,
-        "ret_20d": 4.83
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "FOXA",
-        "score": 65,
-        "price_at_entry": 66.66,
-        "ret_20d": 4.34
-      },
-      {
-        "date": "2026-11-19",
-        "ticker": "ADP",
-        "score": 89,
-        "price_at_entry": 308.29,
-        "ret_20d": 3.89
-      }
-    ],
-    "top_losers": [
-      {
-        "date": "2026-11-18",
-        "ticker": "GILD",
-        "score": 78,
-        "price_at_entry": 170.26,
-        "ret_20d": -8.06
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "KDP",
-        "score": 79,
-        "price_at_entry": 34.79,
-        "ret_20d": -6.37
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "MDLZ",
-        "score": 112,
-        "price_at_entry": 66.75,
-        "ret_20d": -5.93
-      },
-      {
-        "date": "2026-11-19",
-        "ticker": "GILD",
-        "score": 70,
-        "price_at_entry": 170.26,
-        "ret_20d": -5.5
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "COST",
-        "score": 69,
-        "price_at_entry": 1110.08,
-        "ret_20d": -4.4
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "AMD",
-        "score": 63,
-        "price_at_entry": 503.41,
-        "ret_20d": -4.33
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "CART",
-        "score": 89,
-        "price_at_entry": 58.52,
-        "ret_20d": -4.06
-      },
-      {
-        "date": "2026-11-19",
-        "ticker": "MDLZ",
-        "score": 104,
-        "price_at_entry": 66.75,
-        "ret_20d": -3.93
-      },
-      {
-        "date": "2026-11-18",
-        "ticker": "XEL",
-        "score": 97,
-        "price_at_entry": 80.72,
-        "ret_20d": -3.83
-      },
-      {
-        "date": "2026-11-19",
-        "ticker": "KDP",
-        "score": 71,
-        "price_at_entry": 34.79,
-        "ret_20d": -3.17
-      }
-    ]
+    "by_score_band": {}
   }
 }
