@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:14:14",
+  "generated_at": "2026-12-30T01:34:18",
   "signals": [
     {
       "date": "2026-12-01",
@@ -4661,10 +4661,34 @@
       "rs_vs_spy": 1.49,
       "is_recent_breakout": false,
       "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "DLTR",
+      "score": 77,
+      "price_at_entry": 153.58,
+      "pct_above_ma150": 20.72,
+      "rsi": 59.9,
+      "vol_ratio": 1.1,
+      "rs_vs_spy": 1.4,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "CHWY",
+      "score": 69,
+      "price_at_entry": 26.18,
+      "pct_above_ma150": 21.51,
+      "rsi": 59.4,
+      "vol_ratio": 1.05,
+      "rs_vs_spy": 1.49,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
     }
   ],
   "summary": {
-    "total_signals": 335,
+    "total_signals": 337,
     "by_horizon": {
       "1d": {
         "n": 332,
