@@ -1,40 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:38:28",
+  "generated_at": "2027-01-02T01:37:53",
   "signals": [
-    {
-      "date": "2026-12-02",
-      "ticker": "GTLB",
-      "score": 99,
-      "price_at_entry": 52.56,
-      "pct_above_ma150": 32.18,
-      "rsi": 64.3,
-      "vol_ratio": 3.29,
-      "rs_vs_spy": 1.2,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 0.8,
-      "ret_5d": -1.1,
-      "ret_20d": NaN,
-      "max_drawdown_20d": -11.73,
-      "max_gain_20d": 7.32
-    },
-    {
-      "date": "2026-12-02",
-      "ticker": "SMMT",
-      "score": 63,
-      "price_at_entry": 26.16,
-      "pct_above_ma150": 70.18,
-      "rsi": 77.1,
-      "vol_ratio": 1.29,
-      "rs_vs_spy": 1.9,
-      "is_recent_breakout": false,
-      "kind": "watchlist",
-      "ret_1d": 2.28,
-      "ret_5d": -7.19,
-      "ret_20d": NaN,
-      "max_drawdown_20d": -23.26,
-      "max_gain_20d": 4.91
-    },
     {
       "date": "2026-12-03",
       "ticker": "NET",
@@ -3827,7 +3793,7 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 0.85,
-      "ret_5d": NaN
+      "ret_5d": -3.57
     },
     {
       "date": "2026-12-23",
@@ -3841,7 +3807,7 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 1.63,
-      "ret_5d": NaN
+      "ret_5d": 2.46
     },
     {
       "date": "2026-12-23",
@@ -3855,7 +3821,7 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 2.0,
-      "ret_5d": NaN
+      "ret_5d": -1.2
     },
     {
       "date": "2026-12-23",
@@ -3869,7 +3835,7 @@
       "is_recent_breakout": false,
       "kind": "watchlist",
       "ret_1d": 1.4,
-      "ret_5d": NaN
+      "ret_5d": 0.48
     },
     {
       "date": "2026-12-24",
@@ -3934,7 +3900,7 @@
       "rs_vs_spy": 1.4,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": NaN
+      "ret_1d": -1.3
     },
     {
       "date": "2026-12-30",
@@ -3947,7 +3913,7 @@
       "rs_vs_spy": 1.49,
       "is_recent_breakout": false,
       "kind": "watchlist",
-      "ret_1d": NaN
+      "ret_1d": -0.62
     },
     {
       "date": "2027-01-01",
@@ -3996,32 +3962,66 @@
       "rs_vs_spy": 1.19,
       "is_recent_breakout": false,
       "kind": "watchlist"
+    },
+    {
+      "date": "2027-01-02",
+      "ticker": "FOX",
+      "score": 112,
+      "price_at_entry": 65.56,
+      "pct_above_ma150": 15.19,
+      "rsi": 63.1,
+      "vol_ratio": 2.73,
+      "rs_vs_spy": 1.22,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2027-01-02",
+      "ticker": "FOXA",
+      "score": 97,
+      "price_at_entry": 73.55,
+      "pct_above_ma150": 15.58,
+      "rsi": 64.5,
+      "vol_ratio": 1.25,
+      "rs_vs_spy": 1.23,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
+    },
+    {
+      "date": "2027-01-02",
+      "ticker": "CHTR",
+      "score": 69,
+      "price_at_entry": 177.66,
+      "pct_above_ma150": 28.68,
+      "rsi": 60.3,
+      "vol_ratio": 1.19,
+      "rs_vs_spy": 1.68,
+      "is_recent_breakout": false,
+      "kind": "watchlist"
     }
   ],
   "summary": {
-    "total_signals": 286,
+    "total_signals": 287,
     "by_horizon": {
       "1d": {
         "n": 280,
-        "win_rate": 51.8,
-        "avg_return": 0.22,
-        "median_return": 0.14,
+        "win_rate": 51.1,
+        "avg_return": 0.2,
+        "median_return": 0.12,
         "best": 19.98,
         "worst": -10.35,
         "stdev": 3.2
       },
       "5d": {
-        "n": 272,
-        "win_rate": 52.6,
-        "avg_return": 0.28,
-        "median_return": 0.24,
+        "n": 274,
+        "win_rate": 52.9,
+        "avg_return": 0.3,
+        "median_return": 0.28,
         "best": 21.14,
         "worst": -28.15,
-        "stdev": 6.31
+        "stdev": 6.28
       }
     },
-    "by_score_band": {},
-    "top_winners": [],
-    "top_losers": []
+    "by_score_band": {}
   }
 }
